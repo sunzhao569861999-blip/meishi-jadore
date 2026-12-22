@@ -1,3 +1,4 @@
+# Kitchen perfumery, inspired-by recipe.
 import os
 
 # Revised: jasmine kept at 10% dilution, pear note added for the opening.
